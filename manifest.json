@@ -1,0 +1,19 @@
+{
+  "name": "Aetheria — Sphere Sequencer & Wave Game",
+  "short_name": "Aetheria",
+  "description": "Circular step sequencer, physical Karplus-Strong string & Bessel membrane synthesizer, and celestial wave puzzle game.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0d10",
+  "theme_color": "#0b0d10",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
