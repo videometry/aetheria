@@ -1,7 +1,7 @@
 {
-  "name": "Aetheria — Sphere Sequencer & Wave Game",
+  "name": "Aetheria — The Music of the Spheres",
   "short_name": "Aetheria",
-  "description": "Circular step sequencer, physical Karplus-Strong string & Bessel membrane synthesizer, and celestial wave puzzle game.",
+  "description": "Circular physical-modeling string monochord, 3D tensegrity synthesizer, 4-scene performance sequencer, and The Music of the Spheres discovery instrument.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
