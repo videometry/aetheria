@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aetheria-vault-v9';
+const CACHE_NAME = 'aetheria-vault-v10';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', (e) => {
