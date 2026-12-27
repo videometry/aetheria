@@ -1,4 +1,4 @@
-const CACHE_NAME = 'starloom-vault-v13-3';
+const CACHE_NAME = 'starloom-vault-v13-4';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', (e) => {
