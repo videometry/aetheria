@@ -1,7 +1,7 @@
 {
-  "name": "Aetheria — The Music of the Spheres",
-  "short_name": "Aetheria",
-  "description": "Circular physical-modeling string monochord, 3D tensegrity synthesizer, 4-scene performance sequencer, and The Music of the Spheres discovery instrument.",
+  "name": "Starloom — Musical Mandala",
+  "short_name": "Starloom",
+  "description": "Playable musical string mandala, physical-modeling circular sequencer, and The Music of the Spheres discovery instrument.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
